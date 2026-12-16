@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+pilotfish.db
+pilotfish.db-wal
+pilotfish.db-shm
+runs/
