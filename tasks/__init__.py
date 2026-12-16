@@ -45,4 +45,4 @@ def task(name: str) -> Callable[[TaskFn], TaskFn]:
 
 
 # Imported for their side effect: each module registers itself above.
-from . import wikipedia  # noqa: E402,F401
+from . import sandbox, wikipedia  # noqa: E402,F401
