@@ -1,0 +1,5 @@
+# Pinned so a checkout behaves the way it did when it was tested.
+# These are the versions the examples were run against.
+fastapi==0.162.5
+uvicorn==0.54.0
+playwright==1.66.0
